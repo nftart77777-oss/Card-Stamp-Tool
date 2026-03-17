@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Dark Designer Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div class="toolbar">
+            <div class="tool-group">
+                <button onclick="document.getElementById('file-input').click()" class="btn-main">PNG Laden</button>
+                <input type="file" id="file-input" hidden accept="image/png" onchange="loadImage(event)">
+            </div>
+            <div class="tool-group">
+                <button id="btn-pen" class="btn-tool active" onclick="setTool('pen')">✎ Stift</button>
+                <button id="btn-text" class="btn-tool" onclick="setTool('text')">A Text</button>
+                <button id="btn-stamp" class="btn-tool" onclick="setTool('stamp')">🛡 Stempel</button>
+                <button class="btn-undo" onclick="undo()">⤺ Rückgängig</button>
+            </div>
+            <div class="tool-group" id="pen-settings">
+                <select id="pen-type">
+                    <option value="standard">Standard Stift</option>
+                    <option value="calligraphy">Kalligraphie</option>
+                    <option value="marker">Marker</option>
+                </select>
+            </div>
+            <div class="tool-group" id="stamp-settings" style="display:none">
+                <select id="stamp-select" onchange="currentStamp = this.value">
+                    <option value="💀">Schädel</option><option value="⚔️">Schwerter</option><option value="🛡️">Schild</option>
+                    <option value="📜">Schriftrolle</option><option value="🕯️">Kerze</option><option value="🐺">Wolf</option>
+                    <option value="🔥">Flamme</option><option value="🌑">Mond</option><option value="🦇">Fledermaus</option>
+                    <option value="👑">Krone</option><option value="🔱">Dreizack</option><option value="🗝️">Schlüssel</option>
+                    <option value="🩸">Blutstropfen</option><option value="🕸️">Netz</option><option value="⚰️">Sarg</option>
+                    <option value="🏰">Burg</option><option value="🦅">Adler</option><option value="🐉">Drache</option>
+                    <option value="🔯">Siegel</option><option value="🏺">Urne</option><option value="🔪">Dolch</option>
+                    <option value="🌩️">Blitz</option><option value="🧙">Magier</option><option value="🧟">Untoter</option>
+                    <option value="⛓️">Ketten</option><option value="💎">Edelstein</option><option value="🍄">Giftpilz</option>
+                    <option value="🌲">Wald</option><option value="⛰️">Berg</option><option value="🌘">Sichelmond</option>
+                    <option value="👁️">Auge</option><option value="🐍">Schlange</option><option value="🦂">Skorpion</option>
+                    <option value="🦴">Knochen</option><option value="🏹">Bogen</option><option value="⚒️">Hämmer</option>
+                    <option value="⏳">Sanduhr</option><option value="🗺️">Karte</option>
+                    <option value="COIN">🪙 Goldmünze ($)</option><option value="💵">Geldschein</option><option value="💰">Goldsack</option>
+                    <option value="💍">Ring</option><option value="🍷">Kelch</option><option value="👺">Dämon</option>
+                    <option value="🪐">Planet</option><option value="⛈️">Sturm</option><option value="⚓">Anker</option>
+                    <option value="⛓️">Fessel</option><option value="🎭">Maske</option><option value="🧶">Faden</option>
+                    <option value="🪓">Axt</option><option value="🚪">Pforte</option><option value="🧹">Besen</option>
+                    <option value="🔭">Fernrohr</option><option value="⚖️">Waage</option>
+                    <option value="🏹">Köcher</option><option value="🍄">Sporen</option><option value="⛈️">Wolke</option>
+                    <option value="🪵">Holz</option><option value="🕯️">Licht</option><option value="⛓️">Glieder</option>
+                </select>
+            </div>
+            <div class="tool-group">
+                <input type="color" id="color-picker" value="#c5a059" onchange="currentColor = this.value">
+                <input type="range" id="size-slider" min="1" max="100" value="10">
+            </div>
+            <button onclick="saveImage()" class="btn-save">BILD SPEICHERN</button>
+        </div>
+        <div class="canvas-wrapper" id="canvas-area">
+            <canvas id="mainCanvas" width="750" height="1050"></canvas>
+            <div id="ghost-cursor"></div>
+            <div id="text-input-container" style="display:none">
+                <button class="corner-btn top-left" onclick="commitText()">✔</button>
+                <button class="corner-btn top-right" onclick="commitText()">✔</button>
+                <button class="corner-btn bottom-left" onclick="commitText()">✔</button>
+                <button class="corner-btn bottom-right" onclick="commitText()">✔</button>
+                <textarea id="active-textarea" placeholder="Text tippen..."></textarea>
+            </div>
+        </div>
+        <div class="footer">Copyright protected © 2026</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

@@ -1,0 +1,17 @@
+body { background: #050505; color: #e0e0e0; font-family: 'Cinzel', serif; margin: 0; display: flex; justify-content: center; }
+.app-container { padding: 20px; display: flex; flex-direction: column; align-items: center; }
+.toolbar { background: #151515; padding: 12px; border-radius: 8px; display: flex; gap: 15px; border: 1px solid #c5a059; margin-bottom: 15px; flex-wrap: wrap; justify-content: center; }
+.tool-group { display: flex; align-items: center; gap: 10px; border-right: 1px solid #333; padding-right: 15px; }
+.btn-tool, .btn-undo { background: #222; color: #aaa; border: 1px solid #444; padding: 6px 12px; cursor: pointer; }
+.btn-tool.active { background: #c5a059; color: #000; font-weight: bold; }
+.btn-undo:hover { background: #444; color: #fff; }
+.canvas-wrapper { position: relative; width: 750px; height: 1050px; background: #000; border: 2px solid #333; overflow: hidden; }
+canvas { cursor: crosshair; position: absolute; top: 0; left: 0; z-index: 1; }
+#ghost-cursor { position: absolute; pointer-events: none; display: none; transform: translate(-50%, -50%); z-index: 100; opacity: 0.5; color: #c5a059; }
+#text-input-container { position: absolute; border: 2px dashed #c5a059; background: rgba(0,0,0,0.4); display: flex; flex-direction: column; z-index: 200; cursor: move; padding: 0; }
+#active-textarea { background: transparent; border: none; color: white; outline: none; font-family: 'Cinzel', serif; resize: both; min-width: 120px; min-height: 50px; padding: 0px 5px; cursor: text; line-height: 1.1; overflow: hidden; display: block; box-sizing: border-box; }
+.corner-btn { position: absolute; background: #2e7d32; color: white; border: 1px solid white; cursor: pointer; width: 22px; height: 22px; display: flex; justify-content: center; align-items: center; font-size: 14px; z-index: 210; }
+.top-left { top: -25px; left: -25px; } .top-right { top: -25px; right: -25px; }
+.bottom-left { bottom: -25px; left: -25px; } .bottom-right { bottom: -25px; right: -25px; }
+.btn-save { background: #2e7d32; color: white; border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; }
+.footer { width: 100%; text-align: right; font-size: 0.8rem; color: #444; margin-top: 10px; font-style: italic; }
